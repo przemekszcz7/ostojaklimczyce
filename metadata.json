@@ -1,0 +1,6 @@
+{
+  "name": "Ostoja Klimczyce",
+  "description": "Ostoja Klimczyce w Dolinie Bugu. Spotkania ze zwierzętami, zabytkowa stodoła do wynajęcia, ogniska i warsztaty. Klimczyce-Kolonia, Sarnaki. Tel: 608 717 492",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

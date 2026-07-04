@@ -1,0 +1,1409 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ostoja Klimczyce – Konie, Stodoła i Dolina Bugu · Sarnaki</title>
+    <meta name="description" content="Ostoja Klimczyce w Dolinie Bugu. Spotkania ze zwierzętami, zabytkowa stodoła do wynajęcia, ogniska i warsztaty. Klimczyce-Kolonia, Sarnaki. Tel: 608 717 492" />
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/3YW6GryY/720564595-122101458057355521-4306432788052229164-n.jpg" />
+    
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap');
+
+      :root {
+        --earth-dark: #2A1E0A;
+        --earth-deepest: #1E1608;
+        --forest: #3D5C28;
+        --forest-mid: #5A7A3A;
+        --clay: #8C2E1A;
+        --hay: #C49A2A;
+        --hay-pale: #EAD898;
+        --page: #F5EFE0;
+        --surface: #FBF7EE;
+        --border: #DDD0B0;
+        --text: #5A4020;
+        --text-dark: #2A1E0A;
+        --muted: #9A8060;
+
+        --font-serif: 'Playfair Display', Georgia, serif;
+        --font-sans: 'Lato', system-ui, -apple-system, sans-serif;
+        --font-hand: 'Caveat', cursive;
+      }
+
+      /* Base Reset & Fluid Layouts */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background-color: var(--page);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-size: 1rem;
+        line-height: 1.78;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      /* Typography Setup */
+      h1, h2, h3, h4 {
+        font-family: var(--font-serif);
+        color: var(--text-dark);
+        font-weight: 700;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 8vw, 6.5rem);
+        letter-spacing: -0.01em;
+        line-height: 0.92;
+      }
+
+      h2 {
+        font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+        letter-spacing: -0.01em;
+        line-height: 1.2;
+      }
+
+      p {
+        font-family: var(--font-sans);
+        font-weight: 400;
+        font-size: 1rem;
+        color: var(--text);
+        margin-bottom: 1.5rem;
+      }
+
+      /* Structural Spatials */
+      section {
+        padding: 88px 0;
+        position: relative;
+        scroll-margin-top: 65px;
+      }
+
+      .container {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 24px;
+        box-sizing: border-box;
+      }
+
+      /* Reusable Ornamental & Decorative System */
+      .section-label {
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 0.72rem;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        text-align: center;
+        margin-bottom: 4px;
+      }
+
+      .section-label-light {
+        color: var(--clay);
+      }
+
+      .section-label-dark {
+        color: var(--hay);
+      }
+
+      .ornament {
+        font-family: var(--font-sans);
+        font-size: 0.8rem;
+        text-align: center;
+        letter-spacing: 0.2em;
+        margin: 14px 0 20px 0;
+        user-select: none;
+      }
+
+      .ornament-light {
+        color: var(--forest);
+      }
+
+      .ornament-dark {
+        color: rgba(196, 154, 42, 0.5);
+      }
+
+      .section-title {
+        text-align: center;
+        color: var(--earth-dark);
+        margin-bottom: 8px;
+      }
+
+      .section-title-dark {
+        color: var(--surface);
+      }
+
+      .section-tagline {
+        font-family: var(--font-hand);
+        font-weight: 600;
+        font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+        text-align: center;
+        color: var(--forest);
+        margin-bottom: 44px;
+      }
+
+      .section-tagline-dark {
+        color: rgba(251, 247, 238, 0.55);
+      }
+
+      /* Navigation Styles (Sticky Header) */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(245, 239, 224, 0.96);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 2px 10px rgba(42, 30, 10, 0.02);
+      }
+
+      .nav-container {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .nav-logo-link {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+
+      .nav-logo-img {
+        width: 32px;
+        height: 32px;
+        object-fit: cover;
+        border-radius: 4px;
+        border: 1px solid var(--border);
+      }
+
+      .nav-logo-text {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nav-logo-title {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        font-size: 1rem;
+        color: var(--earth-dark);
+        line-height: 1;
+      }
+
+      .nav-logo-subtitle {
+        font-family: var(--font-hand);
+        font-weight: 600;
+        font-size: 1.1rem;
+        color: var(--forest);
+        line-height: 0.9;
+        margin-top: 1px;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-link {
+        font-family: var(--font-sans);
+        font-weight: 500;
+        font-size: 0.875rem;
+        letter-spacing: 0.06em;
+        color: var(--text);
+        text-decoration: none;
+        transition: color 0.2s ease;
+        position: relative;
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 1.5px;
+        background-color: var(--forest);
+        transition: width 0.2s ease;
+      }
+
+      .nav-link:hover {
+        color: var(--forest);
+      }
+
+      .nav-link:hover::after {
+        width: 100%;
+      }
+
+      .nav-cta-pill {
+        background-color: var(--forest);
+        color: #FBF7EE;
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 0.875rem;
+        border-radius: 100px;
+        padding: 9px 22px;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+        border: 1px solid transparent;
+      }
+
+      .nav-cta-pill:hover {
+        background-color: var(--earth-dark);
+        transform: translateY(-1px);
+      }
+
+      .nav-cb {
+        display: none;
+      }
+
+      .nav-burger {
+        display: none;
+        text-decoration: none;
+      }
+
+      /* Mobile Menu Overlay Styles */
+      .mobile-menu-overlay {
+        position: fixed;
+        inset: 0;
+        background-color: var(--page);
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        padding: 40px;
+        
+        /* Start state for animation */
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-24px);
+        transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                    visibility 0.4s ease;
+      }
+
+      .mobile-menu-overlay.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .mobile-menu-close {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.25rem;
+        color: var(--earth-dark);
+        text-decoration: none;
+        cursor: pointer;
+        line-height: 1;
+        transition: color 0.2s ease, transform 0.2s ease;
+      }
+
+      .mobile-menu-close:hover {
+        color: var(--forest);
+        transform: rotate(90deg);
+      }
+
+      .mobile-menu-link {
+        font-family: var(--font-sans);
+        font-weight: 500;
+        font-size: 1.5rem;
+        color: var(--earth-dark);
+        text-decoration: none;
+        transition: color 0.2s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+        letter-spacing: 0.04em;
+        
+        /* Initial state for entrance animation */
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .mobile-menu-link:hover {
+        color: var(--forest);
+      }
+
+      .mobile-menu-cta {
+        background-color: var(--forest);
+        color: #FBF7EE;
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 1.2rem;
+        border-radius: 100px;
+        padding: 12px 32px;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+        border: 1px solid transparent;
+        margin-top: 12px;
+        
+        /* Initial state for entrance animation */
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .mobile-menu-cta:hover {
+        background-color: var(--earth-dark);
+        transform: translateY(-2px);
+      }
+
+      /* Entrance Animation Triggers */
+      .mobile-menu-overlay.active .mobile-menu-link,
+      .mobile-menu-overlay.active .mobile-menu-cta {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .mobile-menu-overlay.active .mobile-menu-link:nth-child(2) { transition-delay: 0.05s; }
+      .mobile-menu-overlay.active .mobile-menu-link:nth-child(3) { transition-delay: 0.1s; }
+      .mobile-menu-overlay.active .mobile-menu-link:nth-child(4) { transition-delay: 0.15s; }
+      .mobile-menu-overlay.active .mobile-menu-link:nth-child(5) { transition-delay: 0.20s; }
+      .mobile-menu-overlay.active .mobile-menu-cta { transition-delay: 0.25s; }
+
+      /* Hero Section */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        position: relative;
+        background-image: url('https://i.ibb.co/9mSB5rNT/721004066-122102480481355521-453840031462601679-n.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, rgba(42,30,10,0.35) 0%, rgba(42,30,10,0.65) 55%, rgba(42,30,10,0.96) 100%);
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        padding: 0 max(24px, 6vw) max(80px, 10vh);
+        max-width: 1080px;
+        width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-label {
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 0.72rem;
+        color: var(--hay);
+        text-transform: uppercase;
+        letter-spacing: 0.22em;
+        margin-bottom: 2px;
+      }
+
+      .hero-title-main {
+        color: var(--surface);
+        display: block;
+      }
+
+      .hero-title-sub {
+        font-family: var(--font-hand);
+        color: var(--hay);
+        font-size: clamp(2.2rem, 6vw, 5rem);
+        font-weight: 600;
+        display: block;
+        margin-top: -10px;
+        margin-left: 10px;
+        text-shadow: 1px 1px 2px rgba(42, 30, 10, 0.5);
+      }
+
+      .hero-desc {
+        font-family: var(--font-sans);
+        font-weight: 300;
+        font-size: 1.05rem;
+        color: rgba(251, 247, 238, 0.65);
+        max-width: 480px;
+        margin-top: 20px;
+        line-height: 1.65;
+      }
+
+      .hero-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 24px;
+      }
+
+      .hero-chip {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 100px;
+        padding: 6px 14px;
+        font-family: var(--font-sans);
+        font-size: 0.82rem;
+        font-weight: 400;
+        color: rgba(251, 247, 238, 0.85);
+        transition: background-color 0.2s ease, border-color 0.2s ease;
+      }
+
+      .hero-chip:hover {
+        background: rgba(255, 255, 255, 0.18);
+        border-color: rgba(255, 255, 255, 0.35);
+      }
+
+      .hero-links {
+        display: flex;
+        gap: 24px;
+        margin-top: 32px;
+        align-items: center;
+      }
+
+      .hero-link-primary {
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: var(--hay);
+        text-decoration: none;
+        transition: color 0.2s ease, transform 0.2s ease;
+      }
+
+      .hero-link-primary:hover {
+        color: var(--surface);
+        transform: translateX(4px);
+      }
+
+      .hero-link-secondary {
+        font-family: var(--font-sans);
+        font-weight: 400;
+        font-size: 0.95rem;
+        color: rgba(251, 247, 238, 0.35);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .hero-link-secondary:hover {
+        color: rgba(251, 247, 238, 0.65);
+      }
+
+      .hero-vertical-text {
+        position: absolute;
+        top: 120px;
+        right: max(24px, 6vw);
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        font-family: var(--font-sans);
+        font-weight: 300;
+        font-size: 0.7rem;
+        color: rgba(255, 255, 255, 0.08);
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        z-index: 2;
+        pointer-events: none;
+      }
+
+      /* About Section */
+      .about-section {
+        background-color: var(--surface);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 56fr 44fr;
+        gap: 72px;
+        align-items: center;
+      }
+
+      .about-left {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .about-left .section-label,
+      .about-left .ornament,
+      .about-left h2,
+      .about-left .section-tagline {
+        text-align: left;
+        align-self: flex-start;
+        margin-left: 0;
+      }
+
+      .about-left .ornament {
+        margin: 14px 0;
+      }
+
+      .about-features {
+        width: 100%;
+        margin-top: 24px;
+      }
+
+      .feature-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border);
+        font-family: var(--font-sans);
+        font-weight: 500;
+        color: var(--earth-dark);
+        transition: padding-left 0.2s ease, color 0.2s ease;
+      }
+
+      .feature-row:hover {
+        padding-left: 6px;
+        color: var(--forest);
+      }
+
+      .feature-bullet {
+        font-size: 1.1rem;
+        user-select: none;
+      }
+
+      .about-right {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .about-card-container {
+        width: 100%;
+        border: 2px solid var(--border);
+        border-radius: 4px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(42, 30, 10, 0.04);
+      }
+
+      .about-image {
+        width: 100%;
+        aspect-ratio: 4/5;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.5s ease;
+      }
+
+      .about-card-container:hover .about-image {
+        transform: scale(1.02);
+      }
+
+      .about-card-banner {
+        background-color: var(--earth-dark);
+        padding: 20px 24px;
+        text-align: center;
+      }
+
+      .about-social-link {
+        font-family: var(--font-hand);
+        font-weight: 600;
+        font-size: 1.2rem;
+        color: var(--hay);
+        text-decoration: none;
+        transition: color 0.2s ease, transform 0.2s ease;
+        display: inline-block;
+      }
+
+      .about-social-link:hover {
+        color: var(--surface);
+        transform: translateY(-1px);
+      }
+
+      /* Offer Section */
+      .offer-section {
+        background-color: var(--page);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .offer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 16px;
+        margin-top: 40px;
+      }
+
+      .offer-card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--forest);
+        border-radius: 4px;
+        padding: 28px 24px;
+        transition: background-color 0.2s ease, border-top-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+      }
+
+      .offer-card:hover {
+        background-color: #FFFFFF;
+        border-top-color: var(--clay);
+        box-shadow: 0 4px 16px rgba(42, 30, 10, 0.08);
+        transform: translateY(-2px);
+      }
+
+      .offer-icon {
+        font-size: 2rem;
+        display: block;
+        margin-bottom: 14px;
+        user-select: none;
+      }
+
+      .offer-name {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        font-size: 1.15rem;
+        color: var(--earth-dark);
+        margin-bottom: 10px;
+      }
+
+      .offer-desc {
+        font-family: var(--font-sans);
+        color: var(--muted);
+        font-size: 0.875rem;
+        line-height: 1.65;
+      }
+
+      /* Gallery Section */
+      .gallery-section {
+        background-color: var(--earth-dark);
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-top: 36px;
+      }
+
+      .gallery-img {
+        aspect-ratio: 3/2;
+        object-fit: cover;
+        width: 100%;
+        display: block;
+        border-radius: 4px;
+        transition: all 0.3s ease;
+      }
+
+      .gallery-img:hover {
+        filter: brightness(1.08) saturate(1.1);
+        outline: 3px solid var(--hay);
+        outline-offset: -3px;
+        transform: scale(1.01);
+      }
+
+      .gallery-caption {
+        font-family: var(--font-sans);
+        font-weight: 400;
+        font-size: 0.82rem;
+        color: rgba(251, 247, 238, 0.35);
+        text-align: center;
+        margin-top: 20px;
+        letter-spacing: 0.02em;
+      }
+
+      /* Contact Section */
+      .contact-section {
+        background-color: var(--surface);
+        border-top: 1px solid var(--border);
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 64px;
+      }
+
+      .contact-left {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .contact-intro {
+        font-family: var(--font-sans);
+        font-size: 1.05rem;
+        color: var(--text);
+        margin-bottom: 24px;
+        line-height: 1.7;
+      }
+
+      .contact-rows {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .contact-row {
+        display: flex;
+        flex-direction: column;
+        padding: 18px 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .contact-row:last-child {
+        border-bottom: none;
+      }
+
+      .contact-label {
+        font-family: var(--font-sans);
+        font-weight: 500;
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--muted);
+        margin-bottom: 6px;
+      }
+
+      .contact-value {
+        font-family: var(--font-sans);
+        font-size: 1rem;
+        color: var(--text);
+      }
+
+      .contact-value-phone {
+        font-family: var(--font-serif);
+        font-size: 1.15rem;
+        color: var(--earth-dark);
+        text-decoration: none;
+        transition: color 0.2s ease;
+        font-weight: 400;
+      }
+
+      .contact-value-phone:hover {
+        color: var(--forest);
+      }
+
+      .contact-value-link {
+        color: var(--forest);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s ease, padding-left 0.2s ease;
+        display: inline-block;
+      }
+
+      .contact-value-link:hover {
+        color: var(--earth-dark);
+        padding-left: 4px;
+      }
+
+      .contact-cta-btn {
+        display: block;
+        background-color: var(--forest);
+        color: #FBF7EE;
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 1rem;
+        border-radius: 100px;
+        padding: 14px 32px;
+        width: 100%;
+        margin-top: 24px;
+        text-align: center;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+        border: none;
+        box-shadow: 0 4px 12px rgba(61, 92, 40, 0.15);
+        cursor: pointer;
+      }
+
+      .contact-cta-btn:hover {
+        background-color: var(--earth-dark);
+        transform: translateY(-1px);
+      }
+
+      .contact-sec-btn {
+        display: block;
+        border: 1.5px solid var(--border);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-weight: 500;
+        font-size: 0.95rem;
+        border-radius: 100px;
+        padding: 12px 32px;
+        width: 100%;
+        margin-top: 10px;
+        text-align: center;
+        text-decoration: none;
+        transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+        box-sizing: border-box;
+      }
+
+      .contact-sec-btn:hover {
+        border-color: var(--forest);
+        color: var(--forest);
+        transform: translateY(-1px);
+      }
+
+      .contact-right {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .map-container {
+        width: 100%;
+        height: 360px;
+        border: 2px solid var(--border);
+        border-radius: 4px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(42, 30, 10, 0.04);
+      }
+
+      .map-container iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Footer Section */
+      footer {
+        background-color: var(--earth-deepest);
+        border-top: 2px solid var(--hay);
+        padding: 28px 0;
+        color: rgba(251, 247, 238, 0.5);
+      }
+
+      .footer-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .footer-logo-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .footer-logo-img {
+        width: 28px;
+        height: 28px;
+        object-fit: cover;
+        border-radius: 4px;
+      }
+
+      .footer-logo-text {
+        display: flex;
+        align-items: baseline;
+        gap: 4px;
+      }
+
+      .footer-logo-title {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        font-size: 0.95rem;
+        color: #FBF7EE;
+      }
+
+      .footer-logo-subtitle {
+        font-family: var(--font-hand);
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: var(--hay);
+      }
+
+      .footer-meta {
+        font-family: var(--font-sans);
+        font-weight: 300;
+        font-size: 0.8rem;
+        color: rgba(251, 247, 238, 0.3);
+        letter-spacing: 0.05em;
+      }
+
+      .footer-copyright {
+        font-family: var(--font-sans);
+        font-weight: 300;
+        font-size: 0.75rem;
+        color: rgba(251, 247, 238, 0.15);
+      }
+
+      .footer-divider {
+        border: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.07);
+        margin: 12px 0;
+      }
+
+      .footer-bottom {
+        font-family: var(--font-sans);
+        font-weight: 300;
+        font-size: 0.78rem;
+        color: rgba(251, 247, 238, 0.18);
+        text-align: center;
+        letter-spacing: 0.04em;
+      }
+
+      /* Responsive Rules & Mobile Menu Fixes */
+      @media (max-width: 768px) {
+        section {
+          padding: 64px 0;
+        }
+
+        .nav-burger {
+          display: block;
+          font-size: 1.75rem;
+          color: var(--earth-dark);
+          cursor: pointer;
+          user-select: none;
+          line-height: 1;
+          transition: color 0.2s ease;
+          text-decoration: none;
+        }
+
+        .nav-burger:hover {
+          color: var(--forest);
+        }
+
+        .nav-menu {
+          display: none;
+        }
+
+        .hero {
+          min-height: calc(100vh - 57px);
+        }
+
+        .hero-vertical-text {
+          display: none;
+        }
+
+        .hero-chips {
+          gap: 8px;
+        }
+
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+
+        .offer-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .gallery-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 48px;
+        }
+
+        .footer-top {
+          flex-direction: column;
+          text-align: center;
+          gap: 12px;
+        }
+
+        .footer-logo-container {
+          justify-content: center;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .offer-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Scroll to Top Button (CSS-only scroll detection) */
+      .scroll-top-wrapper {
+        position: absolute;
+        top: 100vh;
+        right: 24px;
+        bottom: 24px;
+        width: 48px;
+        pointer-events: none;
+        z-index: 90;
+      }
+
+      .scroll-top-btn {
+        position: sticky;
+        top: calc(100vh - 72px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background-color: var(--forest);
+        color: var(--surface);
+        text-decoration: none;
+        font-family: var(--font-sans);
+        font-weight: bold;
+        font-size: 1.25rem;
+        box-shadow: 0 4px 12px rgba(42, 30, 10, 0.15);
+        pointer-events: auto;
+        transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+        border: 1px solid var(--border);
+        cursor: pointer;
+      }
+
+      .scroll-top-btn:hover {
+        background-color: var(--earth-dark);
+        color: var(--hay);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(42, 30, 10, 0.25);
+      }
+
+      @media (max-width: 768px) {
+        .scroll-top-wrapper {
+          right: 16px;
+          bottom: 16px;
+        }
+        .scroll-top-btn {
+          top: calc(100vh - 64px);
+          width: 40px;
+          height: 40px;
+          font-size: 1.1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div id="mobile-menu" class="mobile-menu-overlay">
+      <a href="#" class="mobile-menu-close" aria-label="Zamknij menu">✕</a>
+      <a href="#about" class="mobile-menu-link">O Ostoi</a>
+      <a href="#offer" class="mobile-menu-link">Oferta</a>
+      <a href="#gallery" class="mobile-menu-link">Galeria</a>
+      <a href="#contact" class="mobile-menu-link">Kontakt</a>
+      <a href="#contact" class="mobile-menu-cta">Napisz do nas</a>
+    </div>
+
+    <!-- Navigation Header -->
+    <header id="main-header">
+      <div class="nav-container">
+        <a id="nav-logo" href="#" class="nav-logo-link">
+          <img src="https://i.ibb.co/3YW6GryY/720564595-122101458057355521-4306432788052229164-n.jpg" alt="Logo Ostoja Klimczyce" class="nav-logo-img" />
+          <div class="nav-logo-text">
+            <span class="nav-logo-title">Ostoja</span>
+            <span class="nav-logo-subtitle">Klimczyce</span>
+          </div>
+        </a>
+
+        <!-- Burger for Mobile Navigation -->
+        <a href="#mobile-menu" class="nav-burger" aria-label="Otwórz menu">≡</a>
+
+        <div class="nav-menu">
+          <a id="nav-link-about" href="#about" class="nav-link">O Ostoi</a>
+          <a id="nav-link-offer" href="#offer" class="nav-link">Oferta</a>
+          <a id="nav-link-gallery" href="#gallery" class="nav-link">Galeria</a>
+          <a id="nav-link-contact" href="#contact" class="nav-link">Kontakt</a>
+          <a id="nav-link-cta" href="#contact" class="nav-cta-pill">Napisz do nas</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-vertical-text">Konie · Osły · Kozy · Stodoła · Bug</div>
+      <div class="hero-content">
+        <div class="hero-label">Dolina Bugu · Klimczyce-Kolonia · Sarnaki</div>
+        <div class="ornament ornament-dark">——◆——</div>
+        <h1>
+          <span class="hero-title-main">Ostoja</span>
+          <span class="hero-title-sub">Klimczyce</span>
+        </h1>
+        <p class="hero-desc">
+          Konie, osły, kozy i cisza Doliny Bugu. Zabytkowa stodoła, ogniska, warsztaty i slow life blisko ziemi.
+        </p>
+        <div class="hero-chips">
+          <span class="hero-chip">🐐 Zwierzęta</span>
+          <span class="hero-chip">🏚️ Stodoła</span>
+          <span class="hero-chip">🔥 Ogniska</span>
+          <span class="hero-chip">🌳 Dolina Bugu</span>
+        </div>
+        <div class="hero-links">
+          <a id="hero-cta-about" href="#about" class="hero-link-primary">→ Dowiedz się więcej</a>
+          <a id="hero-cta-contact" href="#contact" class="hero-link-secondary">→ Kontakt</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left">
+            <div class="section-label section-label-light">O Ostoi</div>
+            <div class="ornament ornament-light">——◆——</div>
+            <h2 class="section-title">Stworzone z miłości do natury.</h2>
+            <div class="section-tagline">Slow life blisko ziemi — w sercu Doliny Bugu</div>
+            <p class="about-body-p">
+              Witaj w Ostoi Klimczyce. To miejsce stworzone z miłości do zwierząt, natury i spokojnego życia blisko ziemi.
+            </p>
+            <p class="about-body-p">
+              W sercu Doliny Bugu spotkasz konie, osły, kozy i inne zwierzęta, odpoczniesz wśród zieleni, rozpalisz ognisko i spędzisz czas z dala od pośpiechu.
+            </p>
+            <div class="about-features">
+              <div class="feature-row">
+                <span class="feature-bullet">🌿</span> Spotkania z końmi, osłami i kozami
+              </div>
+              <div class="feature-row">
+                <span class="feature-bullet">🌿</span> Zabytkowa stodoła do wynajęcia
+              </div>
+              <div class="feature-row">
+                <span class="feature-bullet">🌿</span> Ogniska i warsztaty w plenerze
+              </div>
+              <div class="feature-row">
+                <span class="feature-bullet">🌿</span> Dolina Bugu — piękna okolica
+              </div>
+              <div class="feature-row">
+                <span class="feature-bullet">🌿</span> Rodzinne spotkania i kameralne wydarzenia
+              </div>
+              <div class="feature-row">
+                <span class="feature-bullet">🌿</span> Slow life i bliskość natury
+              </div>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div id="about-card-container" class="about-card-container">
+              <img src="https://i.ibb.co/VWYdgBpk/720634672-122101458903355521-4227977426670773114-n.jpg" alt="Zwierzęta w Ostoi Klimczyce" class="about-image" />
+              <div class="about-card-banner">
+                <a id="about-social-banner" href="https://www.facebook.com/ostojaklimczyce/" target="_blank" rel="noopener noreferrer" class="about-social-link">Obserwuj nas na Facebooku i Instagramie</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="offer" class="offer-section">
+      <div class="container">
+        <div class="section-label section-label-light">Oferta</div>
+        <div class="ornament ornament-light">——◆——</div>
+        <h2 class="section-title">Co czeka w Ostoi</h2>
+        <div class="section-tagline">Dla rodzin, dzieci i wszystkich uciekających od miasta</div>
+
+        <div class="offer-grid">
+          <!-- Card 1 -->
+          <div id="offer-card-animals" class="offer-card">
+            <span class="offer-icon">🐐</span>
+            <h3 class="offer-name">Spotkania ze zwierzętami</h3>
+            <p class="offer-desc">Konie, osły, kozy i inne zwierzęta — kontakt z naturą, który zapamięta się na długo. Idealne dla dzieci.</p>
+          </div>
+          <!-- Card 2 -->
+          <div id="offer-card-barn" class="offer-card">
+            <span class="offer-icon">🏚️</span>
+            <h3 class="offer-name">Zabytkowa stodoła</h3>
+            <p class="offer-desc">Wyjątkowa przestrzeń na rodzinne spotkania, warsztaty i kameralne wydarzenia. Pełna klimatu i historii.</p>
+          </div>
+          <!-- Card 3 -->
+          <div id="offer-card-bonfires" class="offer-card">
+            <span class="offer-icon">🔥</span>
+            <h3 class="offer-name">Ogniska i warsztaty</h3>
+            <p class="offer-desc">Ognisko w plenerze, warsztaty na łonie natury — wieczory pełne ciepła i dobrego towarzystwa.</p>
+          </div>
+          <!-- Card 4 -->
+          <div id="offer-card-valley" class="offer-card">
+            <span class="offer-icon">🌳</span>
+            <h3 class="offer-name">Dolina Bugu</h3>
+            <p class="offer-desc">Piękna okolica, spokój, zieleń. Idealne miejsce na prawdziwy wypoczynek z dala od pośpiechu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-label section-label-dark">Galeria</div>
+        <div class="ornament ornament-dark">——◆——</div>
+        <h2 class="section-title section-title-dark">Ostoja w obrazach</h2>
+        <div class="section-tagline section-tagline-dark">Niech zdjęcia mówią same za siebie</div>
+
+        <div class="gallery-grid">
+          <div id="gallery-container-1" class="gallery-img-container">
+            <img src="https://i.ibb.co/9mSB5rNT/721004066-122102480481355521-453840031462601679-n.jpg" alt="Widok na łąki i konie w Ostoi Klimczyce" class="gallery-img" />
+          </div>
+          <div id="gallery-container-2" class="gallery-img-container">
+            <img src="https://i.ibb.co/VWYdgBpk/720634672-122101458903355521-4227977426670773114-n.jpg" alt="Zwierzęta w gospodarstwie Ostoja Klimczyce" class="gallery-img" />
+          </div>
+        </div>
+
+        <div class="gallery-caption">
+          Obserwuj nas na Facebooku i Instagramie — tam więcej zdjęć i aktualności
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-label section-label-light">Kontakt</div>
+        <div class="ornament ornament-light">——◆——</div>
+        <h2 class="section-title">Napisz lub zadzwoń.</h2>
+        <div class="section-tagline">Chętnie odpowiemy na wszystkie pytania</div>
+
+        <div class="contact-grid">
+          <div class="contact-left">
+            <p class="contact-intro">
+              Zapraszamy do kontaktu przez telefon, e-mail, Facebook lub Instagram. Odpiszemy i opowiemy więcej o Ostoi.
+            </p>
+
+            <div class="contact-rows">
+              <!-- Phone -->
+              <div class="contact-row">
+                <span class="contact-label">Telefon</span>
+                <div class="contact-value">
+                  <a id="contact-link-phone" href="tel:608717492" class="contact-value-phone">608 717 492</a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="contact-row">
+                <span class="contact-label">E-mail</span>
+                <div class="contact-value">
+                  <a id="contact-link-email" href="mailto:ostojaklimczyce@gmail.com" class="contact-value-link">ostojaklimczyce@gmail.com</a>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="contact-row">
+                <span class="contact-label">Adres</span>
+                <div class="contact-value">
+                  Klimczyce-Kolonia 20, 08-220 Sarnaki
+                </div>
+              </div>
+
+              <!-- Facebook -->
+              <div class="contact-row">
+                <span class="contact-label">Facebook</span>
+                <div class="contact-value">
+                  <a id="contact-link-fb" href="https://www.facebook.com/ostojaklimczyce/" target="_blank" rel="noopener noreferrer" class="contact-value-link">Ostoja Klimczyce →</a>
+                </div>
+              </div>
+
+              <!-- Instagram -->
+              <div class="contact-row">
+                <span class="contact-label">Instagram</span>
+                <div class="contact-value">
+                  <a id="contact-link-ig" href="https://www.instagram.com/ostoja.klimczyce/" target="_blank" rel="noopener noreferrer" class="contact-value-link">ostoja.klimczyce →</a>
+                </div>
+              </div>
+            </div>
+
+            <a id="contact-btn-phone" href="tel:608717492" class="contact-cta-btn">📞 Zadzwoń: 608 717 492</a>
+            <a id="contact-btn-email" href="mailto:ostojaklimczyce@gmail.com" class="contact-sec-btn">✉️ Napisz e-mail</a>
+          </div>
+
+          <!-- Maps iframe -->
+          <div class="contact-right">
+            <div id="contact-map" class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2437.026047184276!2d22.819013212680467!3d52.35181284855076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4721da41835d8e8d%3A0xa9ddb6af77ab1298!2sKlimczyce-Kolonia%2020%2C%2008-220%20Klimczyce-Kolonia!5e0!3m2!1spl!2spl!4v1783157251026!5m2!1spl!2spl" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+      <div class="container">
+        <div class="footer-top">
+          <a id="footer-logo" href="#" class="footer-logo-container">
+            <img src="https://i.ibb.co/3YW6GryY/720564595-122101458057355521-4306432788052229164-n.jpg" alt="Logo Ostoja Klimczyce" class="footer-logo-img" />
+            <div class="footer-logo-text">
+              <span class="footer-logo-title">Ostoja</span>
+              <span class="footer-logo-subtitle">Klimczyce</span>
+            </div>
+          </a>
+          <span class="footer-meta">Dolina Bugu · Sarnaki</span>
+          <span class="footer-copyright">© 2026</span>
+        </div>
+        <hr class="footer-divider" />
+        <div class="footer-bottom">
+          Klimczyce-Kolonia 20 · 08-220 Sarnaki · 608 717 492 · ostojaklimczyce@gmail.com
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top-wrapper">
+      <a href="#" class="scroll-top-btn" aria-label="Przewiń do góry">↑</a>
+    </div>
+
+    <!-- Script to handle Mobile Menu and smooth scrolling -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const burger = document.querySelector('.nav-burger');
+        const menu = document.getElementById('mobile-menu');
+        const closeBtn = document.querySelector('.mobile-menu-close');
+        
+        if (burger && menu && closeBtn) {
+          // Open menu
+          burger.addEventListener('click', (e) => {
+            e.preventDefault();
+            menu.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling when menu is open
+          });
+
+          // Close menu
+          closeBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            menu.classList.remove('active');
+            document.body.style.overflow = ''; // Restore body scrolling
+          });
+        }
+
+        // Close menu and smooth scroll when clicking menu links
+        const mobileLinks = document.querySelectorAll('.mobile-menu-link, .mobile-menu-cta');
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', (e) => {
+            const targetId = link.getAttribute('href');
+            if (targetId && targetId.startsWith('#')) {
+              e.preventDefault();
+              
+              // Close menu
+              if (menu) {
+                menu.classList.remove('active');
+                document.body.style.overflow = '';
+              }
+              
+              // Smooth scroll to target
+              const targetElement = document.querySelector(targetId);
+              if (targetElement) {
+                // Wait slightly for the menu close animation to start/complete for a smoother visual transition
+                setTimeout(() => {
+                  targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 150);
+              }
+            }
+          });
+        });
+
+        // Smooth scroll for scroll-to-top button
+        const scrollTopBtn = document.querySelector('.scroll-top-btn');
+        if (scrollTopBtn) {
+          scrollTopBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+      });
+    </script>
+
+  </body>
+</html>
